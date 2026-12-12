@@ -26,4 +26,7 @@ FIGURES = REPORTS / "figures"
 RESULTS = REPORTS / "results"
 
 for _p in (FIGURES, RESULTS, MODELS):
-    _p.mkdir(parents=True, exist_ok=True)
+    try:
+        _p.mkdir(parents=True, exist_ok=True)
+    except OSError:  # read-only install (the Docker image runs as a non-root user)
+        pass
