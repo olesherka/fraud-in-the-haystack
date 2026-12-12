@@ -1,0 +1,15 @@
+# data: download creditcard.csv.zip from Kaggle (see data/README.md); never commit it
+data/raw/*
+!data/raw/.gitkeep
+# experiment tracking (local MLflow store)
+mlruns/
+mlartifacts/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+mlflow.db
