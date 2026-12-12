@@ -1,0 +1,401 @@
+{
+  "vae": {
+    "recon": 20.85311109496056,
+    "kl": 9.912120033701791,
+    "kl_per_dim": [
+      2.873,
+      2.454,
+      2.529,
+      2.023
+    ],
+    "interp_prob": [
+      0.999,
+      0.983,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "beta_sweep": [
+    {
+      "beta": 0.1,
+      "reconstruction": 18.6289,
+      "KL": 23.2743,
+      "active dims": 4.0,
+      "precision": 0.958,
+      "coverage": 0.5865,
+      "spread ratio": 0.3218,
+      "modes used": 1.8
+    },
+    {
+      "beta": 0.5,
+      "reconstruction": 20.0829,
+      "KL": 13.0077,
+      "active dims": 4.0,
+      "precision": 0.9068,
+      "coverage": 0.7454,
+      "spread ratio": 0.4818,
+      "modes used": 2.0
+    },
+    {
+      "beta": 1.0,
+      "reconstruction": 21.9618,
+      "KL": 10.2749,
+      "active dims": 4.0,
+      "precision": 0.8863,
+      "coverage": 0.8055,
+      "spread ratio": 0.5534,
+      "modes used": 2.8
+    },
+    {
+      "beta": 2.0,
+      "reconstruction": 25.8194,
+      "KL": 8.0308,
+      "active dims": 4.0,
+      "precision": 0.8741,
+      "coverage": 0.8707,
+      "spread ratio": 0.6107,
+      "modes used": 3.0
+    },
+    {
+      "beta": 4.0,
+      "reconstruction": 30.5356,
+      "KL": 6.155,
+      "active dims": 4.0,
+      "precision": 0.8664,
+      "coverage": 0.8972,
+      "spread ratio": 0.6298,
+      "modes used": 3.2
+    },
+    {
+      "beta": 8.0,
+      "reconstruction": 39.0333,
+      "KL": 4.5591,
+      "active dims": 4.0,
+      "precision": 0.8757,
+      "coverage": 0.8892,
+      "spread ratio": 0.6319,
+      "modes used": 3.2
+    }
+  ],
+  "collapse": {
+    "real_shares": [
+      0.4662,
+      0.2882,
+      0.1754,
+      0.0526,
+      0.0175
+    ],
+    "mean": {
+      "GAN": {
+        "JS divergence": 0.0378,
+        "modes used": 3.0,
+        "share M1": 0.4766,
+        "share M2": 0.3535,
+        "share M3": 0.1699,
+        "share M4": 0.0,
+        "share M5": 0.0,
+        "coverage": 0.7699,
+        "spread ratio": 0.8674,
+        "near-duplicate share": 0.0
+      },
+      "SMOTE": {
+        "JS divergence": 0.0004,
+        "modes used": 4.2,
+        "share M1": 0.466,
+        "share M2": 0.2882,
+        "share M3": 0.17,
+        "share M4": 0.0576,
+        "share M5": 0.0182,
+        "coverage": 1.0,
+        "spread ratio": 0.9495,
+        "near-duplicate share": 0.362
+      },
+      "VAE": {
+        "JS divergence": 0.0875,
+        "modes used": 2.8,
+        "share M1": 0.6426,
+        "share M2": 0.329,
+        "share M3": 0.0231,
+        "share M4": 0.005,
+        "share M5": 0.0003,
+        "coverage": 0.8055,
+        "spread ratio": 0.5534,
+        "near-duplicate share": 0.004
+      }
+    },
+    "std": {
+      "GAN": {
+        "JS divergence": 0.0013,
+        "modes used": 0.0,
+        "share M1": 0.0188,
+        "share M2": 0.0189,
+        "share M3": 0.0068,
+        "share M4": 0.0,
+        "share M5": 0.0,
+        "coverage": 0.0107,
+        "spread ratio": 0.0306,
+        "near-duplicate share": 0.0
+      },
+      "SMOTE": {
+        "JS divergence": 0.0004,
+        "modes used": 0.4472,
+        "share M1": 0.0142,
+        "share M2": 0.0047,
+        "share M3": 0.011,
+        "share M4": 0.0048,
+        "share M5": 0.0021,
+        "coverage": 0.0,
+        "spread ratio": 0.0113,
+        "near-duplicate share": 0.0225
+      },
+      "VAE": {
+        "JS divergence": 0.0231,
+        "modes used": 0.4472,
+        "share M1": 0.0642,
+        "share M2": 0.0527,
+        "share M3": 0.0103,
+        "share M4": 0.0028,
+        "share M5": 0.0007,
+        "coverage": 0.0681,
+        "spread ratio": 0.0611,
+        "near-duplicate share": 0.0028
+      }
+    },
+    "min_real_pair": 0.40874313637653426
+  },
+  "quality": {
+    "mean": {
+      "GAN": {
+        "precision": 0.5699,
+        "recall": 0.1757,
+        "density": 0.4603,
+        "coverage (held-out)": 0.8432,
+        "C2ST AUC (train frauds)": 0.9767
+      },
+      "SMOTE": {
+        "precision": 0.581,
+        "recall": 0.2324,
+        "density": 0.549,
+        "coverage (held-out)": 0.8514,
+        "C2ST AUC (train frauds)": 0.4725
+      },
+      "VAE": {
+        "precision": 0.7394,
+        "recall": 0.0757,
+        "density": 0.836,
+        "coverage (held-out)": 0.8459,
+        "C2ST AUC (train frauds)": 0.9922
+      }
+    },
+    "std": {
+      "GAN": {
+        "precision": 0.0096,
+        "recall": 0.0478,
+        "density": 0.0274,
+        "coverage (held-out)": 0.0121,
+        "C2ST AUC (train frauds)": 0.0049
+      },
+      "SMOTE": {
+        "precision": 0.0061,
+        "recall": 0.0999,
+        "density": 0.0134,
+        "coverage (held-out)": 0.0191,
+        "C2ST AUC (train frauds)": 0.0175
+      },
+      "VAE": {
+        "precision": 0.0411,
+        "recall": 0.0389,
+        "density": 0.1595,
+        "coverage (held-out)": 0.0296,
+        "C2ST AUC (train frauds)": 0.0022
+      }
+    }
+  },
+  "tstr": {
+    "mean": {
+      "TSTR GAN": {
+        "PR-AUC": 0.7814,
+        "recall @ 0.1% FPR": 0.773
+      },
+      "TSTR SMOTE": {
+        "PR-AUC": 0.7853,
+        "recall @ 0.1% FPR": 0.7784
+      },
+      "TSTR VAE": {
+        "PR-AUC": 0.7252,
+        "recall @ 0.1% FPR": 0.7432
+      },
+      "real + GAN": {
+        "PR-AUC": 0.8093,
+        "recall @ 0.1% FPR": 0.7973
+      },
+      "real + SMOTE": {
+        "PR-AUC": 0.8029,
+        "recall @ 0.1% FPR": 0.8027
+      },
+      "real + VAE": {
+        "PR-AUC": 0.7943,
+        "recall @ 0.1% FPR": 0.7946
+      },
+      "real only": {
+        "PR-AUC": 0.7966,
+        "recall @ 0.1% FPR": 0.8027
+      }
+    },
+    "std": {
+      "TSTR GAN": {
+        "PR-AUC": 0.0048,
+        "recall @ 0.1% FPR": 0.0113
+      },
+      "TSTR SMOTE": {
+        "PR-AUC": 0.006,
+        "recall @ 0.1% FPR": 0.0074
+      },
+      "TSTR VAE": {
+        "PR-AUC": 0.0192,
+        "recall @ 0.1% FPR": 0.0214
+      },
+      "real + GAN": {
+        "PR-AUC": 0.0095,
+        "recall @ 0.1% FPR": 0.0135
+      },
+      "real + SMOTE": {
+        "PR-AUC": 0.0088,
+        "recall @ 0.1% FPR": 0.0154
+      },
+      "real + VAE": {
+        "PR-AUC": 0.0077,
+        "recall @ 0.1% FPR": 0.0222
+      },
+      "real only": {
+        "PR-AUC": 0.0059,
+        "recall @ 0.1% FPR": 0.0181
+      }
+    },
+    "diff_vs_real": {
+      "real + SMOTE": [
+        0.0064,
+        -0.0011,
+        0.0138
+      ],
+      "real + VAE": [
+        -0.0022,
+        -0.0137,
+        0.0093
+      ],
+      "real + GAN": [
+        0.0128,
+        -0.0059,
+        0.0314
+      ],
+      "TSTR SMOTE": [
+        -0.0113,
+        -0.0226,
+        0.0001
+      ],
+      "TSTR VAE": [
+        -0.0713,
+        -0.0945,
+        -0.0481
+      ],
+      "TSTR GAN": [
+        -0.0152,
+        -0.0257,
+        -0.0046
+      ]
+    }
+  },
+  "blind_spots": {
+    "GAN|trained on real": {
+      "near": 0.672,
+      "middle": 0.883,
+      "far": 0.856,
+      "far - near": 0.18399999999999994
+    },
+    "GAN|trained on synthetic": {
+      "near": 0.64,
+      "middle": 0.867,
+      "far": 0.816,
+      "far - near": 0.17599999999999993
+    },
+    "SMOTE|trained on real": {
+      "near": 0.576,
+      "middle": 0.942,
+      "far": 0.896,
+      "far - near": 0.32000000000000006
+    },
+    "SMOTE|trained on synthetic": {
+      "near": 0.544,
+      "middle": 0.925,
+      "far": 0.872,
+      "far - near": 0.32799999999999996
+    },
+    "VAE|trained on real": {
+      "near": 0.68,
+      "middle": 0.85,
+      "far": 0.88,
+      "far - near": 0.19999999999999996
+    },
+    "VAE|trained on synthetic": {
+      "near": 0.576,
+      "middle": 0.808,
+      "far": 0.856,
+      "far - near": 0.28
+    }
+  },
+  "blind_gap": {
+    "GAN": {
+      "mean|near": -0.03200000000000003,
+      "mean|middle": -0.016666666666666653,
+      "mean|far": -0.039999999999999994,
+      "std|near": 0.059329587896765276,
+      "std|middle": 0.03726779962499646,
+      "std|far": 0.0692820323027551
+    },
+    "SMOTE": {
+      "mean|near": -0.03199999999999999,
+      "mean|middle": -0.016666666666666673,
+      "mean|far": -0.024,
+      "std|near": 0.033466401061363005,
+      "std|middle": 0.022821773229381934,
+      "std|far": 0.035777087639996624
+    },
+    "VAE": {
+      "mean|near": -0.10399999999999998,
+      "mean|middle": -0.04166666666666667,
+      "mean|far": -0.023999999999999976,
+      "std|near": 0.066932802122726,
+      "std|middle": 0.029462782549439494,
+      "std|far": 0.06066300355241241
+    }
+  },
+  "privacy": {
+    "holdout_median": 5.359497331070305,
+    "holdout_p5": 2.5768082780532415,
+    "mean": {
+      "GAN": {
+        "median DCR": 5.7849,
+        "median DCR / held-out median": 1.0794,
+        "share closer than 5th pct of held-out (2.58)": 0.0002,
+        "exact copies (DCR < 1e-6)": 0.0
+      },
+      "SMOTE": {
+        "median DCR": 1.117,
+        "median DCR / held-out median": 0.2084,
+        "share closer than 5th pct of held-out (2.58)": 0.8658,
+        "exact copies (DCR < 1e-6)": 0.0
+      },
+      "VAE": {
+        "median DCR": 5.4665,
+        "median DCR / held-out median": 1.02,
+        "share closer than 5th pct of held-out (2.58)": 0.0015,
+        "exact copies (DCR < 1e-6)": 0.0
+      }
+    }
+  }
+}
