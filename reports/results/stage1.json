@@ -1,0 +1,354 @@
+{
+  "data": {
+    "rows_raw": 284807,
+    "duplicates": 1081,
+    "rows": 283726,
+    "frauds": 473,
+    "dev_rows": 226980,
+    "dev_frauds": 399,
+    "test_rows": 56746,
+    "test_frauds": 74
+  },
+  "eda": {
+    "night_share_legit": 0.08376610309511286,
+    "night_share_fraud": 0.24312896405919662,
+    "amount_corr_top": {
+      "V2": -0.452,
+      "V5": -0.287,
+      "V6": 0.165,
+      "V20": 0.145,
+      "V16": -0.101,
+      "V1": -0.098,
+      "V7": 0.096,
+      "V21": 0.087
+    }
+  },
+  "pca": {
+    "pc1": 0.06048757373266726,
+    "pc12": 0.1049994629949529,
+    "n_for_80pct": 22
+  },
+  "k_criteria": {
+    "best_k": {
+      "silhouette": 2,
+      "Davies-Bouldin": 2,
+      "Calinski-Harabasz": 2,
+      "GMM BIC": 9,
+      "stability (ARI)": 4
+    },
+    "table": [
+      {
+        "k": 2,
+        "inertia": 551474.9749,
+        "silhouette": 0.1748,
+        "Davies-Bouldin": 2.4803,
+        "Calinski-Harabasz": 829.8657,
+        "GMM BIC": 1393242.8163,
+        "ARI mean (20 boot)": 0.3132,
+        "ARI sd": 0.4563,
+        "k-means vs GMM ARI": 0.0092
+      },
+      {
+        "k": 3,
+        "inertia": 532227.2103,
+        "silhouette": 0.0571,
+        "Davies-Bouldin": 3.1953,
+        "Calinski-Harabasz": 791.5156,
+        "GMM BIC": 1326373.882,
+        "ARI mean (20 boot)": 0.5319,
+        "ARI sd": 0.3088,
+        "k-means vs GMM ARI": 0.0135
+      },
+      {
+        "k": 4,
+        "inertia": 514470.4745,
+        "silhouette": 0.0644,
+        "Davies-Bouldin": 3.0958,
+        "Calinski-Harabasz": 775.9143,
+        "GMM BIC": 1288266.9755,
+        "ARI mean (20 boot)": 0.5427,
+        "ARI sd": 0.2526,
+        "k-means vs GMM ARI": 0.0255
+      },
+      {
+        "k": 5,
+        "inertia": 501447.046,
+        "silhouette": 0.0469,
+        "Davies-Bouldin": 3.0148,
+        "Calinski-Harabasz": 726.8414,
+        "GMM BIC": 1278349.4553,
+        "ARI mean (20 boot)": 0.2177,
+        "ARI sd": 0.1262,
+        "k-means vs GMM ARI": 0.1924
+      },
+      {
+        "k": 6,
+        "inertia": 483069.6728,
+        "silhouette": 0.0648,
+        "Davies-Bouldin": 2.6633,
+        "Calinski-Harabasz": 755.6919,
+        "GMM BIC": 1241220.3568,
+        "ARI mean (20 boot)": 0.1702,
+        "ARI sd": 0.1632,
+        "k-means vs GMM ARI": 0.0224
+      },
+      {
+        "k": 7,
+        "inertia": 470417.9422,
+        "silhouette": 0.0491,
+        "Davies-Bouldin": 2.685,
+        "Calinski-Harabasz": 736.2634,
+        "GMM BIC": 1230342.8438,
+        "ARI mean (20 boot)": 0.3415,
+        "ARI sd": 0.189,
+        "k-means vs GMM ARI": 0.3264
+      },
+      {
+        "k": 8,
+        "inertia": 457523.1606,
+        "silhouette": 0.0683,
+        "Davies-Bouldin": 2.5326,
+        "Calinski-Harabasz": 729.33,
+        "GMM BIC": 1210503.7253,
+        "ARI mean (20 boot)": 0.417,
+        "ARI sd": 0.2195,
+        "k-means vs GMM ARI": 0.3495
+      },
+      {
+        "k": 9,
+        "inertia": 448521.1147,
+        "silhouette": 0.0707,
+        "Davies-Bouldin": 2.5596,
+        "Calinski-Harabasz": 701.0944,
+        "GMM BIC": 1204058.9544,
+        "ARI mean (20 boot)": 0.423,
+        "ARI sd": 0.1166,
+        "k-means vs GMM ARI": 0.1639
+      }
+    ]
+  },
+  "stability": {
+    "k": 3,
+    "kmeans_ari_mean": 0.5319438072306768,
+    "kmeans_ari_sd": 0.30878620091207765,
+    "gmm_ari_mean": 0.8491522871711139,
+    "gmm_ari_sd": 0.24758572001417892,
+    "kmeans_vs_gmm_ari": 0.013496330993420142,
+    "k2_ari_mean": 0.3132406344221035,
+    "k2_ari_sd": 0.45630986012827307
+  },
+  "null_trap": {
+    "Gaussian null|k=2": {
+      "silhouette": 0.037446839939942585,
+      "ari": 0.9148306817575337
+    },
+    "Gaussian null|k=3": {
+      "silhouette": 0.028206546645614495,
+      "ari": 0.5339857804145207
+    },
+    "Gaussian null|k=4": {
+      "silhouette": 0.024960555106020917,
+      "ari": 0.3430605599470936
+    },
+    "Gaussian null|k=6": {
+      "silhouette": 0.023015100732748987,
+      "ari": 0.24906182394977688
+    },
+    "permutation null|k=2": {
+      "silhouette": 0.027677809633858498,
+      "ari": 0.19671914095674825
+    },
+    "permutation null|k=3": {
+      "silhouette": 0.025337696264324167,
+      "ari": 0.16212412382855612
+    },
+    "permutation null|k=4": {
+      "silhouette": 0.026124521996321825,
+      "ari": 0.20328046361078544
+    },
+    "permutation null|k=6": {
+      "silhouette": 0.026439770036662848,
+      "ari": 0.24753557245468788
+    },
+    "real data|k=2": {
+      "silhouette": 0.40306092356864587,
+      "ari": 0.1545196896071703
+    },
+    "real data|k=3": {
+      "silhouette": 0.06761730035291508,
+      "ari": 0.47790041915362247
+    },
+    "real data|k=4": {
+      "silhouette": 0.06830438198152874,
+      "ari": 0.5491924670667363
+    },
+    "real data|k=6": {
+      "silhouette": 0.07205685339230526,
+      "ari": 0.3721717307623629
+    }
+  },
+  "anomaly": {
+    "table": {
+      "Autoencoder (29-32-8-32-29)": {
+        "PR-AUC": 0.11421262393200449,
+        "ROC-AUC": 0.9183893185251881,
+        "recall@1% flagged": 0.518918918918919,
+        "precision@1% flagged": 0.06772486772486772
+      },
+      "Isolation Forest": {
+        "PR-AUC": 0.0462508261033928,
+        "ROC-AUC": 0.9469753880079967,
+        "recall@1% flagged": 0.5108108108108108,
+        "precision@1% flagged": 0.06666666666666667
+      }
+    },
+    "std": {
+      "Autoencoder (29-32-8-32-29)": {
+        "PR-AUC": 0.058366684871617065,
+        "ROC-AUC": 0.009338251755790066,
+        "recall@1% flagged": 0.12147137867159044
+      },
+      "Isolation Forest": {
+        "PR-AUC": 0.002811147979744264,
+        "ROC-AUC": 0.00253007723089536,
+        "recall@1% flagged": 0.017619465960007137
+      }
+    },
+    "dbscan": [
+      {
+        "eps (k-distance quantile)": "5.26 (95%)",
+        "clusters": 1,
+        "frauds flagged": "60 / 74",
+        "recall": 0.8108108108108109,
+        "legit flagged": 0.0258,
+        "est. precision on full test": 0.03941824970357476
+      },
+      {
+        "eps (k-distance quantile)": "6.26 (97%)",
+        "clusters": 3,
+        "frauds flagged": "32 / 74",
+        "recall": 0.43243243243243246,
+        "legit flagged": 0.0135,
+        "est. precision on full test": 0.04014693779231989
+      },
+      {
+        "eps (k-distance quantile)": "9.13 (99%)",
+        "clusters": 1,
+        "frauds flagged": "11 / 74",
+        "recall": 0.14864864864864866,
+        "legit flagged": 0.004,
+        "est. precision on full test": 0.04627915586819696
+      }
+    ],
+    "test_fraud_rate": 0.0013040566735981391
+  },
+  "profiles": {
+    "kmeans": [
+      {
+        "cluster": 0,
+        "transactions": 202,
+        "frauds": 162,
+        "fraud_rate": 0.80198,
+        "median_amount": 49.73,
+        "night_share": 0.37129,
+        "share": 0.00089,
+        "share_of_all_frauds": 0.40602
+      },
+      {
+        "cluster": 1,
+        "transactions": 96866,
+        "frauds": 93,
+        "fraud_rate": 0.00096,
+        "median_amount": 91.495,
+        "night_share": 0.05201,
+        "share": 0.42676,
+        "share_of_all_frauds": 0.23308
+      },
+      {
+        "cluster": 2,
+        "transactions": 129912,
+        "frauds": 144,
+        "fraud_rate": 0.00111,
+        "median_amount": 8.99,
+        "night_share": 0.14417,
+        "share": 0.57235,
+        "share_of_all_frauds": 0.3609
+      }
+    ],
+    "gmm": [
+      {
+        "cluster": 0,
+        "transactions": 23481,
+        "frauds": 361,
+        "fraud_rate": 0.01537,
+        "median_amount": 49.95,
+        "night_share": 0.11367,
+        "share": 0.10345,
+        "share_of_all_frauds": 0.90476
+      },
+      {
+        "cluster": 1,
+        "transactions": 88612,
+        "frauds": 16,
+        "fraud_rate": 0.00018,
+        "median_amount": 24.95,
+        "night_share": 0.09843,
+        "share": 0.3904,
+        "share_of_all_frauds": 0.0401
+      },
+      {
+        "cluster": 2,
+        "transactions": 114887,
+        "frauds": 22,
+        "fraud_rate": 0.00019,
+        "median_amount": 20.0,
+        "night_share": 0.10838,
+        "share": 0.50615,
+        "share_of_all_frauds": 0.05514
+      }
+    ],
+    "fraud_island_cluster": 0,
+    "centroid_top": {
+      "0": {
+        "V17": -15.6,
+        "V14": -11.5,
+        "V12": -11.1,
+        "V3": -10.8
+      },
+      "1": {
+        "log_amount": 0.8,
+        "V2": -0.5,
+        "V5": -0.4,
+        "V4": -0.3
+      },
+      "2": {
+        "log_amount": -0.6,
+        "V2": 0.4,
+        "V5": 0.3,
+        "V4": 0.2
+      }
+    },
+    "k2_profile": [
+      {
+        "cluster": 0,
+        "transactions": 20278,
+        "frauds": 118,
+        "fraud_rate": 0.0058,
+        "median_amount": 15.285,
+        "night_share": 0.7987,
+        "share": 0.0893,
+        "share_of_all_frauds": 0.2957
+      },
+      {
+        "cluster": 1,
+        "transactions": 206702,
+        "frauds": 281,
+        "fraud_rate": 0.0014,
+        "median_amount": 24.99,
+        "night_share": 0.037,
+        "share": 0.9107,
+        "share_of_all_frauds": 0.7043
+      }
+    ]
+  }
+}
