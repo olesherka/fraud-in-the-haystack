@@ -1,0 +1,9 @@
+data/
+notebooks/
+reports/
+mlruns/
+tests/
+.git/
+.github/
+**/__pycache__/
+*.ipynb

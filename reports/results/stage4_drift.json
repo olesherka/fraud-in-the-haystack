@@ -1,0 +1,502 @@
+{
+  "natural": {
+    "all_hours": {
+      "hour": {
+        "PSI": 8.88418,
+        "KS": 0.69645,
+        "KS p-value": 0.0
+      },
+      "V1": {
+        "PSI": 0.82453,
+        "KS": 0.26578,
+        "KS p-value": 0.0
+      },
+      "V3": {
+        "PSI": 0.57431,
+        "KS": 0.34761,
+        "KS p-value": 0.0
+      },
+      "V28": {
+        "PSI": 0.40209,
+        "KS": 0.22324,
+        "KS p-value": 0.0
+      },
+      "V11": {
+        "PSI": 0.26852,
+        "KS": 0.14351,
+        "KS p-value": 0.0
+      },
+      "V25": {
+        "PSI": 0.21848,
+        "KS": 0.21856,
+        "KS p-value": 0.0
+      },
+      "V15": {
+        "PSI": 0.16701,
+        "KS": 0.16658,
+        "KS p-value": 0.0
+      },
+      "V12": {
+        "PSI": 0.1516,
+        "KS": 0.08855,
+        "KS p-value": 0.0
+      },
+      "V5": {
+        "PSI": 0.12202,
+        "KS": 0.15798,
+        "KS p-value": 0.0
+      },
+      "V22": {
+        "PSI": 0.11862,
+        "KS": 0.12207,
+        "KS p-value": 0.0
+      },
+      "V4": {
+        "PSI": 0.11358,
+        "KS": 0.1341,
+        "KS p-value": 0.0
+      },
+      "V26": {
+        "PSI": 0.10671,
+        "KS": 0.06341,
+        "KS p-value": 0.0
+      },
+      "V24": {
+        "PSI": 0.10561,
+        "KS": 0.05927,
+        "KS p-value": 0.0
+      },
+      "V23": {
+        "PSI": 0.10536,
+        "KS": 0.13826,
+        "KS p-value": 0.0
+      },
+      "score": {
+        "PSI": 0.08946,
+        "KS": 0.13251,
+        "KS p-value": 0.0
+      },
+      "V21": {
+        "PSI": 0.07736,
+        "KS": 0.09144,
+        "KS p-value": 0.0
+      },
+      "V14": {
+        "PSI": 0.06141,
+        "KS": 0.0861,
+        "KS p-value": 0.0
+      },
+      "V7": {
+        "PSI": 0.05443,
+        "KS": 0.08971,
+        "KS p-value": 0.0
+      },
+      "V9": {
+        "PSI": 0.04913,
+        "KS": 0.05046,
+        "KS p-value": 0.0
+      },
+      "V6": {
+        "PSI": 0.04845,
+        "KS": 0.0973,
+        "KS p-value": 0.0
+      },
+      "V20": {
+        "PSI": 0.04231,
+        "KS": 0.09607,
+        "KS p-value": 0.0
+      },
+      "V27": {
+        "PSI": 0.03398,
+        "KS": 0.05041,
+        "KS p-value": 0.0
+      },
+      "V17": {
+        "PSI": 0.03213,
+        "KS": 0.0756,
+        "KS p-value": 0.0
+      },
+      "V8": {
+        "PSI": 0.03176,
+        "KS": 0.07273,
+        "KS p-value": 0.0
+      },
+      "V13": {
+        "PSI": 0.03014,
+        "KS": 0.04373,
+        "KS p-value": 0.0
+      },
+      "V19": {
+        "PSI": 0.0259,
+        "KS": 0.0519,
+        "KS p-value": 0.0
+      },
+      "V10": {
+        "PSI": 0.02487,
+        "KS": 0.03624,
+        "KS p-value": 0.0
+      },
+      "V18": {
+        "PSI": 0.02149,
+        "KS": 0.0592,
+        "KS p-value": 0.0
+      },
+      "V2": {
+        "PSI": 0.01436,
+        "KS": 0.03645,
+        "KS p-value": 0.0
+      },
+      "log_amount": {
+        "PSI": 0.01338,
+        "KS": 0.05309,
+        "KS p-value": 0.0
+      },
+      "V16": {
+        "PSI": 0.00878,
+        "KS": 0.02782,
+        "KS p-value": 0.0
+      }
+    },
+    "same_hours": {
+      "V1": {
+        "PSI": 1.5784,
+        "KS": 0.40167,
+        "KS p-value": 0.0
+      },
+      "V3": {
+        "PSI": 1.3118,
+        "KS": 0.50491,
+        "KS p-value": 0.0
+      },
+      "V28": {
+        "PSI": 0.88764,
+        "KS": 0.34694,
+        "KS p-value": 0.0
+      },
+      "V15": {
+        "PSI": 0.45474,
+        "KS": 0.29498,
+        "KS p-value": 0.0
+      },
+      "V25": {
+        "PSI": 0.44827,
+        "KS": 0.30186,
+        "KS p-value": 0.0
+      },
+      "V11": {
+        "PSI": 0.35509,
+        "KS": 0.1634,
+        "KS p-value": 0.0
+      },
+      "V5": {
+        "PSI": 0.323,
+        "KS": 0.25543,
+        "KS p-value": 0.0
+      },
+      "V22": {
+        "PSI": 0.29436,
+        "KS": 0.20224,
+        "KS p-value": 0.0
+      },
+      "V4": {
+        "PSI": 0.22937,
+        "KS": 0.17776,
+        "KS p-value": 0.0
+      },
+      "V23": {
+        "PSI": 0.22376,
+        "KS": 0.18514,
+        "KS p-value": 0.0
+      },
+      "V24": {
+        "PSI": 0.2101,
+        "KS": 0.08637,
+        "KS p-value": 0.0
+      },
+      "V26": {
+        "PSI": 0.20951,
+        "KS": 0.07769,
+        "KS p-value": 0.0
+      },
+      "V21": {
+        "PSI": 0.17167,
+        "KS": 0.15087,
+        "KS p-value": 0.0
+      },
+      "V7": {
+        "PSI": 0.15759,
+        "KS": 0.13465,
+        "KS p-value": 0.0
+      },
+      "V8": {
+        "PSI": 0.11187,
+        "KS": 0.14616,
+        "KS p-value": 0.0
+      },
+      "V14": {
+        "PSI": 0.09586,
+        "KS": 0.10131,
+        "KS p-value": 0.0
+      },
+      "V27": {
+        "PSI": 0.09106,
+        "KS": 0.09218,
+        "KS p-value": 0.0
+      },
+      "V20": {
+        "PSI": 0.0908,
+        "KS": 0.13951,
+        "KS p-value": 0.0
+      },
+      "V9": {
+        "PSI": 0.08728,
+        "KS": 0.12631,
+        "KS p-value": 0.0
+      },
+      "V6": {
+        "PSI": 0.08354,
+        "KS": 0.11722,
+        "KS p-value": 0.0
+      },
+      "V10": {
+        "PSI": 0.0811,
+        "KS": 0.05583,
+        "KS p-value": 0.0
+      },
+      "V17": {
+        "PSI": 0.05025,
+        "KS": 0.08483,
+        "KS p-value": 0.0
+      },
+      "V18": {
+        "PSI": 0.0485,
+        "KS": 0.09473,
+        "KS p-value": 0.0
+      },
+      "score": {
+        "PSI": 0.04234,
+        "KS": 0.09248,
+        "KS p-value": 0.0
+      },
+      "hour": {
+        "PSI": 0.04155,
+        "KS": 0.05537,
+        "KS p-value": 0.0
+      },
+      "V2": {
+        "PSI": 0.03792,
+        "KS": 0.04337,
+        "KS p-value": 0.0
+      },
+      "V19": {
+        "PSI": 0.03039,
+        "KS": 0.05423,
+        "KS p-value": 0.0
+      },
+      "V16": {
+        "PSI": 0.01078,
+        "KS": 0.01809,
+        "KS p-value": 0.0
+      },
+      "V12": {
+        "PSI": 0.00851,
+        "KS": 0.03258,
+        "KS p-value": 0.0
+      },
+      "V13": {
+        "PSI": 0.00472,
+        "KS": 0.01902,
+        "KS p-value": 0.0
+      },
+      "log_amount": {
+        "PSI": 0.0047,
+        "KS": 0.02271,
+        "KS p-value": 0.0
+      }
+    }
+  },
+  "covariate": {
+    "base": {
+      "PR-AUC": 0.8012523728452869,
+      "recall": 0.8243243243243243,
+      "false alarms": 75,
+      "cost (50x)": 725.0
+    },
+    "mean": {
+      "seed": 2.0,
+      "PSI log_amount": 0.19766959286099844,
+      "PSI V2": 0.09918180190689226,
+      "PSI score": 0.002144714900083373,
+      "PR-AUC": 0.7982896779353451,
+      "recall": 0.8243243243243243,
+      "false alarms": 81.6,
+      "cost (50x)": 731.6
+    },
+    "std": {
+      "seed": 1.5811388300841898,
+      "PSI log_amount": 0.002080482492822002,
+      "PSI V2": 0.0006264006510461815,
+      "PSI score": 8.181941855038009e-05,
+      "PR-AUC": 0.00043091712990365864,
+      "recall": 0.0,
+      "false alarms": 2.073644135332772,
+      "cost (50x)": 2.073644135332772
+    }
+  },
+  "concept": [
+    {
+      "alpha": 0.0,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 0.0,
+      "PR-AUC": 0.80125,
+      "recall": 0.82432,
+      "false alarms": 75,
+      "cost (50x)": 725.0
+    },
+    {
+      "alpha": 0.1,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 1.40646,
+      "PR-AUC": 0.78846,
+      "recall": 0.81081,
+      "false alarms": 75,
+      "cost (50x)": 775.0
+    },
+    {
+      "alpha": 0.2,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 2.43528,
+      "PR-AUC": 0.74325,
+      "recall": 0.77027,
+      "false alarms": 75,
+      "cost (50x)": 925.0
+    },
+    {
+      "alpha": 0.3,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 3.67927,
+      "PR-AUC": 0.70423,
+      "recall": 0.75676,
+      "false alarms": 75,
+      "cost (50x)": 975.0
+    },
+    {
+      "alpha": 0.4,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 5.26168,
+      "PR-AUC": 0.63533,
+      "recall": 0.68919,
+      "false alarms": 75,
+      "cost (50x)": 1225.0
+    },
+    {
+      "alpha": 0.5,
+      "max input PSI (all traffic)": 0.0,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 7.46747,
+      "PR-AUC": 0.50761,
+      "recall": 0.63514,
+      "false alarms": 75,
+      "cost (50x)": 1425.0
+    },
+    {
+      "alpha": 0.6,
+      "max input PSI (all traffic)": 1e-05,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 9.06633,
+      "PR-AUC": 0.29797,
+      "recall": 0.44595,
+      "false alarms": 75,
+      "cost (50x)": 2125.0
+    },
+    {
+      "alpha": 0.7,
+      "max input PSI (all traffic)": 1e-05,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 10.45348,
+      "PR-AUC": 0.0884,
+      "recall": 0.2027,
+      "false alarms": 75,
+      "cost (50x)": 3025.0
+    },
+    {
+      "alpha": 0.8,
+      "max input PSI (all traffic)": 1e-05,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 11.08264,
+      "PR-AUC": 0.01697,
+      "recall": 0.02703,
+      "false alarms": 75,
+      "cost (50x)": 3675.0
+    },
+    {
+      "alpha": 0.9,
+      "max input PSI (all traffic)": 2e-05,
+      "score PSI (all traffic)": 0.0,
+      "max input PSI (confirmed frauds only)": 12.24605,
+      "PR-AUC": 0.0066,
+      "recall": 0.0,
+      "false alarms": 75,
+      "cost (50x)": 3775.0
+    },
+    {
+      "alpha": 1.0,
+      "max input PSI (all traffic)": 3e-05,
+      "score PSI (all traffic)": 1e-05,
+      "max input PSI (confirmed frauds only)": 12.56628,
+      "PR-AUC": 0.002,
+      "recall": 0.0,
+      "false alarms": 75,
+      "cost (50x)": 3775.0
+    }
+  ],
+  "rules": [
+    {
+      "signal": "input PSI per feature (hour-matched reference)",
+      "window": "daily",
+      "warn": "> 0.10",
+      "act": "> 0.25",
+      "action": "check seasonality and upstream data first; retrain only if labelled metrics also moved"
+    },
+    {
+      "signal": "score PSI (all traffic)",
+      "window": "daily",
+      "warn": "> 0.10",
+      "act": "> 0.25",
+      "action": "inspect score histogram; compare alert volume with capacity"
+    },
+    {
+      "signal": "alert rate (share blocked)",
+      "window": "hourly",
+      "warn": "x2 vs reference",
+      "act": "x3",
+      "action": "possible pipeline bug or attack: roll back to previous model version"
+    },
+    {
+      "signal": "recall on confirmed frauds",
+      "window": "weekly (labels delayed)",
+      "warn": "< 0.75",
+      "act": "< 0.65",
+      "action": "concept drift: retrain on recent labelled data, review features"
+    },
+    {
+      "signal": "input PSI on confirmed frauds",
+      "window": "weekly",
+      "warn": "> 0.25",
+      "act": "> 1.0",
+      "action": "fraud pattern changed: retrain, update Model Card"
+    },
+    {
+      "signal": "API latency p95 / error rate",
+      "window": "5 min",
+      "warn": "> 100 ms / > 1%",
+      "act": "> 300 ms / > 5%",
+      "action": "roll back container image"
+    }
+  ]
+}
