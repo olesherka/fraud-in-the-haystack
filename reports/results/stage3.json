@@ -1,0 +1,490 @@
+{
+  "groups": {
+    "amount": [
+      {
+        "g": "< EUR 10",
+        "n": 75199.0,
+        "frauds": 194.0,
+        "FPR": 0.0016132257849476703,
+        "FPR 95% CI": "[0.0013, 0.0019]",
+        "TPR": 0.865979381443299,
+        "TPR 95% CI": "[0.8199, 0.9135]"
+      },
+      {
+        "g": "> EUR 100",
+        "n": 47183.0,
+        "frauds": 110.0,
+        "FPR": 0.0012746160219233955,
+        "FPR 95% CI": "[0.0009, 0.0016]",
+        "TPR": 0.8090909090909091,
+        "TPR 95% CI": "[0.7300, 0.8807]"
+      },
+      {
+        "g": "EUR 10-100",
+        "n": 104598.0,
+        "frauds": 95.0,
+        "FPR": 0.0006602681262738868,
+        "FPR 95% CI": "[0.0005, 0.0008]",
+        "TPR": 0.9157894736842105,
+        "TPR 95% CI": "[0.8585, 0.9667]"
+      }
+    ],
+    "amount_gaps": {
+      "FPR gap": {
+        "low": 0.0006605610887930641,
+        "median": 0.0009617323387321856,
+        "high": 0.0012809738680380647
+      },
+      "TPR gap": {
+        "low": 0.033427887901572056,
+        "median": 0.10873015873015879,
+        "high": 0.20434149090242543
+      }
+    },
+    "time": [
+      {
+        "g": "day",
+        "n": 203138.0,
+        "frauds": 284.0,
+        "FPR": 0.0009711418064223531,
+        "FPR 95% CI": "[0.0008, 0.0011]",
+        "TPR": 0.8345070422535211,
+        "TPR 95% CI": "[0.7898, 0.8741]"
+      },
+      {
+        "g": "night",
+        "n": 23842.0,
+        "frauds": 115.0,
+        "FPR": 0.002233742150292915,
+        "FPR 95% CI": "[0.0017, 0.0028]",
+        "TPR": 0.9304347826086956,
+        "TPR 95% CI": "[0.8828, 0.9732]"
+      }
+    ],
+    "time_gaps": {
+      "FPR gap": {
+        "low": 0.0006938567065496237,
+        "median": 0.0012618070772531511,
+        "high": 0.0018689259042013425
+      },
+      "TPR gap": {
+        "low": 0.033920786504326096,
+        "median": 0.0971990174648863,
+        "high": 0.15648983267181538
+      }
+    },
+    "test_amount": [
+      {
+        "g": "< EUR 10",
+        "n": 21674.0,
+        "frauds": 44.0,
+        "FPR": 0.0014331946370781323,
+        "FPR 95% CI": "[0.0010, 0.0020]",
+        "TPR": 0.8409090909090909,
+        "TPR 95% CI": "[0.7292, 0.9412]"
+      },
+      {
+        "g": "> EUR 100",
+        "n": 10093.0,
+        "frauds": 15.0,
+        "FPR": 0.0035721373288350863,
+        "FPR 95% CI": "[0.0024, 0.0048]",
+        "TPR": 0.8,
+        "TPR 95% CI": "[0.5714, 1.0000]"
+      },
+      {
+        "g": "EUR 10-100",
+        "n": 24979.0,
+        "frauds": 15.0,
+        "FPR": 0.0003204614645088928,
+        "FPR 95% CI": "[0.0001, 0.0006]",
+        "TPR": 0.8,
+        "TPR 95% CI": "[0.5625, 1.0000]"
+      }
+    ],
+    "test_amount_gaps": {
+      "FPR gap": {
+        "low": 0.0020382966669959313,
+        "median": 0.0032507759845870733,
+        "high": 0.004452422035417263
+      },
+      "TPR gap": {
+        "low": 0.03329365079365079,
+        "median": 0.14709734709734712,
+        "high": 0.36194805194805196
+      }
+    },
+    "subgroups": [
+      {
+        "g": "< EUR 10 | day",
+        "n": 66342.0,
+        "frauds": 117.0,
+        "FPR": 0.001374103435258588,
+        "FPR 95% CI": "[0.0011, 0.0017]",
+        "TPR": 0.811965811965812,
+        "TPR 95% CI": "[0.7387, 0.8774]"
+      },
+      {
+        "g": "EUR 10-100 | day",
+        "n": 92852.0,
+        "frauds": 77.0,
+        "FPR": 0.0005712745890595526,
+        "FPR 95% CI": "[0.0004, 0.0007]",
+        "TPR": 0.9090909090909091,
+        "TPR 95% CI": "[0.8427, 0.9710]"
+      },
+      {
+        "g": "> EUR 100 | day",
+        "n": 43944.0,
+        "frauds": 90.0,
+        "FPR": 0.0012085556619692616,
+        "FPR 95% CI": "[0.0009, 0.0016]",
+        "TPR": 0.8,
+        "TPR 95% CI": "[0.7073, 0.8831]"
+      },
+      {
+        "g": "< EUR 10 | night",
+        "n": 8857.0,
+        "frauds": 77.0,
+        "FPR": 0.003416856492027335,
+        "FPR 95% CI": "[0.0023, 0.0047]",
+        "TPR": 0.948051948051948,
+        "TPR 95% CI": "[0.8955, 0.9885]"
+      },
+      {
+        "g": "EUR 10-100 | night",
+        "n": 11746.0,
+        "frauds": 18.0,
+        "FPR": 0.001364256480218281,
+        "FPR 95% CI": "[0.0008, 0.0021]",
+        "TPR": 0.9444444444444444,
+        "TPR 95% CI": "[0.8124, 1.0000]"
+      },
+      {
+        "g": "> EUR 100 | night",
+        "n": 3239.0,
+        "frauds": 20.0,
+        "FPR": 0.0021745883814849334,
+        "FPR 95% CI": "[0.0006, 0.0040]",
+        "TPR": 0.85,
+        "TPR 95% CI": "[0.6957, 1.0000]"
+      }
+    ],
+    "worst_fpr_subgroup": "< EUR 10 | night",
+    "best_fpr_subgroup": "EUR 10-100 | day"
+  },
+  "proxy": {
+    "band_acc": 0.8636091285575822,
+    "band_majority": 0.4608247422680412,
+    "night_auc": 0.898855565459874,
+    "amount_top": {
+      "V2": -8.812,
+      "V7": 6.435,
+      "V5": -5.619,
+      "V20": 3.473
+    },
+    "night_top": {
+      "V12": -0.727,
+      "V9": 0.641,
+      "V13": 0.549,
+      "V14": 0.384
+    }
+  },
+  "unaware": {
+    "fpr": {
+      "with amount and hour": {
+        "< EUR 10": 0.0016132257849476703,
+        "EUR 10-100": 0.0006602681262738868,
+        "> EUR 100": 0.0012746160219233955
+      },
+      "without (unaware)": {
+        "< EUR 10": 0.002106526231584561,
+        "EUR 10-100": 0.0011769997033577984,
+        "> EUR 100": 0.002018142034712043
+      }
+    },
+    "gap_aware": {
+      "low": 0.0006605610887930641,
+      "median": 0.0009617323387321856,
+      "high": 0.0012809738680380647
+    },
+    "gap_unaware": {
+      "low": 0.0006456975379166854,
+      "median": 0.0010074710636689944,
+      "high": 0.001372615109653522
+    },
+    "cost_aware": 3000.0,
+    "cost_unaware": 2976.0
+  },
+  "tradeoff": [
+    {
+      "lambda": 0.0,
+      "data": "development (OOF)",
+      "cost (50x)": 3000,
+      "FPR gap": 0.000953,
+      "TPR gap": 0.106699,
+      "frauds caught": 344,
+      "false alarms": 250,
+      "thr < EUR 10": 0.002188,
+      "thr EUR 10-100": 0.002188,
+      "thr > EUR 100": 0.002188
+    },
+    {
+      "lambda": 0.0,
+      "data": "test",
+      "cost (50x)": 725,
+      "FPR gap": 0.003252,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 75,
+      "thr < EUR 10": 0.002188,
+      "thr EUR 10-100": 0.002188,
+      "thr > EUR 100": 0.002188
+    },
+    {
+      "lambda": 0.1,
+      "data": "development (OOF)",
+      "cost (50x)": 2994,
+      "FPR gap": 0.000877,
+      "TPR gap": 0.106699,
+      "frauds caught": 344,
+      "false alarms": 244,
+      "thr < EUR 10": 0.00232,
+      "thr EUR 10-100": 0.002013,
+      "thr > EUR 100": 0.002211
+    },
+    {
+      "lambda": 0.1,
+      "data": "test",
+      "cost (50x)": 727,
+      "FPR gap": 0.003172,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 77,
+      "thr < EUR 10": 0.00232,
+      "thr EUR 10-100": 0.002013,
+      "thr > EUR 100": 0.002211
+    },
+    {
+      "lambda": 0.2,
+      "data": "development (OOF)",
+      "cost (50x)": 3049,
+      "FPR gap": 0.000783,
+      "TPR gap": 0.115789,
+      "frauds caught": 343,
+      "false alarms": 249,
+      "thr < EUR 10": 0.00246,
+      "thr EUR 10-100": 0.001852,
+      "thr > EUR 100": 0.002236
+    },
+    {
+      "lambda": 0.2,
+      "data": "test",
+      "cost (50x)": 729,
+      "FPR gap": 0.002952,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 79,
+      "thr < EUR 10": 0.00246,
+      "thr EUR 10-100": 0.001852,
+      "thr > EUR 100": 0.002236
+    },
+    {
+      "lambda": 0.3,
+      "data": "development (OOF)",
+      "cost (50x)": 3048,
+      "FPR gap": 0.000751,
+      "TPR gap": 0.115789,
+      "frauds caught": 343,
+      "false alarms": 248,
+      "thr < EUR 10": 0.002608,
+      "thr EUR 10-100": 0.001703,
+      "thr > EUR 100": 0.00226
+    },
+    {
+      "lambda": 0.3,
+      "data": "test",
+      "cost (50x)": 729,
+      "FPR gap": 0.002872,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 79,
+      "thr < EUR 10": 0.002608,
+      "thr EUR 10-100": 0.001703,
+      "thr > EUR 100": 0.00226
+    },
+    {
+      "lambda": 0.4,
+      "data": "development (OOF)",
+      "cost (50x)": 3099,
+      "FPR gap": 0.000672,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 249,
+      "thr < EUR 10": 0.002765,
+      "thr EUR 10-100": 0.001567,
+      "thr > EUR 100": 0.002285
+    },
+    {
+      "lambda": 0.4,
+      "data": "test",
+      "cost (50x)": 729,
+      "FPR gap": 0.002613,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 79,
+      "thr < EUR 10": 0.002765,
+      "thr EUR 10-100": 0.001567,
+      "thr > EUR 100": 0.002285
+    },
+    {
+      "lambda": 0.5,
+      "data": "development (OOF)",
+      "cost (50x)": 3097,
+      "FPR gap": 0.000627,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 247,
+      "thr < EUR 10": 0.002932,
+      "thr EUR 10-100": 0.001442,
+      "thr > EUR 100": 0.00231
+    },
+    {
+      "lambda": 0.5,
+      "data": "test",
+      "cost (50x)": 728,
+      "FPR gap": 0.002433,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 78,
+      "thr < EUR 10": 0.002932,
+      "thr EUR 10-100": 0.001442,
+      "thr > EUR 100": 0.00231
+    },
+    {
+      "lambda": 0.6,
+      "data": "development (OOF)",
+      "cost (50x)": 3096,
+      "FPR gap": 0.000544,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 246,
+      "thr < EUR 10": 0.003109,
+      "thr EUR 10-100": 0.001327,
+      "thr > EUR 100": 0.002335
+    },
+    {
+      "lambda": 0.6,
+      "data": "test",
+      "cost (50x)": 728,
+      "FPR gap": 0.002353,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 78,
+      "thr < EUR 10": 0.003109,
+      "thr EUR 10-100": 0.001327,
+      "thr > EUR 100": 0.002335
+    },
+    {
+      "lambda": 0.7,
+      "data": "development (OOF)",
+      "cost (50x)": 3097,
+      "FPR gap": 0.000375,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 247,
+      "thr < EUR 10": 0.003297,
+      "thr EUR 10-100": 0.00122,
+      "thr > EUR 100": 0.00236
+    },
+    {
+      "lambda": 0.7,
+      "data": "test",
+      "cost (50x)": 728,
+      "FPR gap": 0.00235,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 78,
+      "thr < EUR 10": 0.003297,
+      "thr EUR 10-100": 0.00122,
+      "thr > EUR 100": 0.00236
+    },
+    {
+      "lambda": 0.8,
+      "data": "development (OOF)",
+      "cost (50x)": 3101,
+      "FPR gap": 0.000245,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 251,
+      "thr < EUR 10": 0.003496,
+      "thr EUR 10-100": 0.001123,
+      "thr > EUR 100": 0.002386
+    },
+    {
+      "lambda": 0.8,
+      "data": "test",
+      "cost (50x)": 729,
+      "FPR gap": 0.002251,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 79,
+      "thr < EUR 10": 0.003496,
+      "thr EUR 10-100": 0.001123,
+      "thr > EUR 100": 0.002386
+    },
+    {
+      "lambda": 0.9,
+      "data": "development (OOF)",
+      "cost (50x)": 3101,
+      "FPR gap": 0.000166,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 251,
+      "thr < EUR 10": 0.003707,
+      "thr EUR 10-100": 0.001033,
+      "thr > EUR 100": 0.002412
+    },
+    {
+      "lambda": 0.9,
+      "data": "test",
+      "cost (50x)": 732,
+      "FPR gap": 0.002251,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 82,
+      "thr < EUR 10": 0.003707,
+      "thr EUR 10-100": 0.001033,
+      "thr > EUR 100": 0.002412
+    },
+    {
+      "lambda": 1.0,
+      "data": "development (OOF)",
+      "cost (50x)": 3101,
+      "FPR gap": 5e-06,
+      "TPR gap": 0.115789,
+      "frauds caught": 342,
+      "false alarms": 251,
+      "thr < EUR 10": 0.003931,
+      "thr EUR 10-100": 0.00095,
+      "thr > EUR 100": 0.002438
+    },
+    {
+      "lambda": 1.0,
+      "data": "test",
+      "cost (50x)": 737,
+      "FPR gap": 0.002251,
+      "TPR gap": 0.040909,
+      "frauds caught": 61,
+      "false alarms": 87,
+      "thr < EUR 10": 0.003931,
+      "thr EUR 10-100": 0.00095,
+      "thr > EUR 100": 0.002438
+    }
+  ],
+  "eq_thresholds": {
+    "< EUR 10": 0.003930504106182478,
+    "EUR 10-100": 0.0009503118200550914,
+    "> EUR 100": 0.002438489293216623
+  }
+}
